@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/abode(.html)?",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/clear-passkeys",
       "destination": "/clear-passkey-management",
       "permanent": true
