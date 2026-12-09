@@ -166,7 +166,7 @@
     close.className = 'cs-close';
     close.href = '/';
     close.setAttribute('aria-label', 'Close project');
-    close.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>';
+    close.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>';
     close.addEventListener('click', function (e) {
       var from = '';
       try { from = document.referrer ? new URL(document.referrer) : ''; } catch (err) {}
