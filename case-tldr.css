@@ -132,14 +132,18 @@ html.tldr-on .tldr::before {
   top: 0;
   z-index: 3;
   display: block;
-  --bar: calc(3.875rem + var(--safe-top, 0px));   /* solid through the icon row */
+  --bar: calc(2.5rem + var(--safe-top, 0px));   /* solid through the icon row */
   height: calc(var(--bar) + 1.25rem);
   margin-bottom: calc(-1 * (var(--bar) + 1.25rem));
   background: linear-gradient(var(--bg) var(--bar), transparent);
   pointer-events: none;
 }
+/* Once the name shows under the toggle, the backing reaches down past it too
+   (at the top it would wash out the big title). */
+html.tldr-on.vt-titled .tldr::before { --bar: calc(3.875rem + var(--safe-top, 0px)); }
 @media (max-width: 50.5625rem) {
-  html.tldr-on .tldr::before { --bar: calc(4.375rem + var(--safe-top, 0px)); }
+  html.tldr-on .tldr::before { --bar: calc(3.125rem + var(--safe-top, 0px)); }
+  html.tldr-on.vt-titled .tldr::before { --bar: calc(4.375rem + var(--safe-top, 0px)); }
 }
 /* Things that belong to the detailed view step aside. */
 html.tldr-on .bd-pill,
