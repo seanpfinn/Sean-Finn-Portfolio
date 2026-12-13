@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="nav-icon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Floor Planner – Sean Finn</title>
+  <meta name="description" content="A one-bedroom floor plan you can furnish from above, then walk through in 3D. One toggle raises the walls and drops you to eye level." />
+  <link rel="canonical" href="https://www.seanpfinn.com/floor-planner" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sean Finn" />
+  <meta property="og:title" content="Floor Planner – Sean Finn" />
+  <meta property="og:description" content="A one-bedroom floor plan you can furnish from above, then walk through in 3D. One toggle raises the walls and drops you to eye level." />
+  <meta property="og:url" content="https://www.seanpfinn.com/floor-planner" />
+  <meta property="og:image" content="https://www.seanpfinn.com/assets/og/floor-planner.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Floor Planner – Sean Finn" />
+  <meta name="twitter:description" content="A one-bedroom floor plan you can furnish from above, then walk through in 3D. One toggle raises the walls and drops you to eye level." />
+  <meta name="twitter:image" content="https://www.seanpfinn.com/assets/og/floor-planner.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case-study.css" />
+  <link rel="stylesheet" href="case-layout.css" />
+  <link rel="stylesheet" href="case-tldr.css" />
+  <link rel="stylesheet" href="board-layout.css" />
+  <link rel="expect" href="#cs-ready" blocking="render" />
+  <script src="page-transition.js"></script>
+  <style>
+    .proj-panel-new.proj-panel--room { background: #f3f2ef; }
+    .proj-panel--room img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .proj-panel--room-live { padding: 0; }
+    .proj-panel--room-live iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    @media (max-width: 50.5625rem) { .proj-panel-new.proj-panel--room-live { height: 34rem; } }
+  </style>
+  <style>
+    html { overflow-y: scroll !important; height: auto !important; }
+    body { overflow: visible !important; height: auto !important; }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PC6GDRNEB8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PC6GDRNEB8');</script>
+</head>
+<body class="proj-page">
+  <!-- Phone edge treatment for Safari's floating bars (styles.css, "EDGES"). -->
+  <div class="edge-top" aria-hidden="true"></div>
+  <div class="edge-bottom" aria-hidden="true"></div>
+
+  <nav class="splash-nav blur-in" style="animation-delay:0s">
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
+        <svg width="18" height="16" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 2C4 3.10457 3.10457 4 2 4C0.89543 4 0 3.10457 0 2C0 0.89543 0.89543 0 2 0C3.10457 0 4 0.89543 4 2Z" fill="currentColor"/>
+          <path d="M11 2C11 3.10457 10.1046 4 9 4C7.89543 4 7 3.10457 7 2C7 0.89543 7.89543 0 9 0C10.1046 0 11 0.89543 11 2Z" fill="currentColor"/>
+          <path d="M18 2C18 3.10457 17.1046 4 16 4C14.8954 4 14 3.10457 14 2C14 0.89543 14.8954 0 16 0C17.1046 0 18 0.89543 18 2Z" fill="currentColor"/>
+          <path d="M4 8C4 9.10457 3.10457 10 2 10C0.89543 10 0 9.10457 0 8C0 6.89543 0.89543 6 2 6C3.10457 6 4 6.89543 4 8Z" fill="currentColor"/>
+          <path d="M11 8C11 9.10457 10.1046 10 9 10C7.89543 10 7 9.10457 7 8C7 6.89543 7.89543 6 9 6C10.1046 6 11 6.89543 11 8Z" fill="currentColor"/>
+          <path d="M18 8C18 9.10457 17.1046 10 16 10C14.8954 10 14 9.10457 14 8C14 6.89543 14.8954 6 16 6C17.1046 6 18 6.89543 18 8Z" fill="currentColor"/>
+          <path d="M4 14C4 15.1046 3.10457 16 2 16C0.89543 16 0 15.1046 0 14C0 12.8954 0.89543 12 2 12C3.10457 12 4 12.8954 4 14Z" fill="currentColor"/>
+          <path d="M11 14C11 15.1046 10.1046 16 9 16C7.89543 16 7 15.1046 7 14C7 12.8954 7.89543 12 9 12C10.1046 12 11 12.8954 11 14Z" fill="currentColor"/>
+          <path d="M18 14C18 15.1046 17.1046 16 16 16C14.8954 16 14 15.1046 14 14C14 12.8954 14.8954 12 16 12C17.1046 12 18 12.8954 18 14Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <div class="splash-nav-links" id="splash-nav-links">
+            <button class="nav-close-btn" id="nav-close-btn" aria-label="Close navigation">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 2L16 16M16 2L2 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-overlay-scroll">
+      <a href="/" class="splash-nav-link">Home</a>
+      <div class="splash-nav-work-group">
+        <button class="splash-nav-work-btn" id="nav-work-btn" aria-expanded="false">
+          <span class="splash-nav-link">Projects</span>
+          <svg class="splash-nav-caret" id="nav-work-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-work-submenu-wrap" id="nav-work-submenu-wrap">
+          <div class="nav-work-submenu" id="nav-work-submenu">
+            <div class="nav-company-group">
+              <div class="nav-company-header">
+                <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="nav-company-label">CLEAR</span>
+              </div>
+              <div class="nav-company-projects">
+                <!-- <a href="clear-watchos-app.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  watchOS App
+                </a> -->
+                <!-- <a href="clear-referrals.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  CLEAR+ Guest Passes
+                </a> -->
+                <!-- <a href="clear-flight-sharing.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Flight Sharing
+                </a> -->
+                <!-- <a href="clear-onboarding.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  App Onboarding
+                </a> -->
+                <!-- <a href="clear-widgets.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Widgets
+                </a> -->
+                <!-- <a href="clear-messages.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Messages
+                </a> -->
+                <!-- <a href="clear-passkey-management.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Passkey Management
+                </a> -->
+                <a href="clear-live-activity.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Live Activities
+                </a>
+                <a href="clear-terminal-guide.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Terminal Guide
+                </a>
+                <a href="clear-location-details.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Locations
+                </a>
+                <a href="clear-vault.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Vault
+                </a>
+              </div>
+            </div>
+            <div class="nav-company-group">
+              <div class="nav-company-header">
+                <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="nav-company-label">FINREZ</span>
+              </div>
+              <div class="nav-company-projects">
+                <a href="spectra.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Spectra
+                </a>
+                <a href="ucrfc-club-hub.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  UCRFC Club Hub
+                </a>
+              </div>
+            </div>
+            <div class="nav-company-group">
+              <div class="nav-company-header">
+                <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="nav-company-label">PERSONAL</span>
+              </div>
+              <div class="nav-company-projects">
+                <!-- <a href="plate.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Plate
+                </a> -->
+                <a href="music-box.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Music Box
+                </a>
+                <a href="burned.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Burned
+                </a>
+                <a href="room-editor.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Room Editor
+                </a>
+                <a href="metrarium.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Metrarium
+                </a>
+                <a href="pickguard-bench.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Pickguard Bench
+                </a>
+                <a href="floor-planner.html" class="nav-project-item">
+                  <svg class="nav-tree-icon" width="10" height="11" viewBox="0 0 10 11" fill="none" aria-hidden="true"><path d="M1.5 0.5V7H9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Floor Planner
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="timeline.html" class="splash-nav-link">About</a>
+      <div class="nav-social" aria-label="Elsewhere">
+        <a href="mailto:sean@seanpfinn.com" class="nav-social-link">Email</a>
+        <a href="https://x.com/seanpfinn" class="nav-social-link" target="_blank" rel="noopener">X</a>
+        <a href="https://linkedin.com/in/seanpfinn" class="nav-social-link" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/seanpfinn" class="nav-social-link" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.spottedinprod.com/sean" class="nav-social-link" target="_blank" rel="noopener">SIP</a>
+      </div>
+      </div>
+        </div>
+    <button class="dark-toggle" id="dark-toggle" aria-label="Toggle dark mode"><svg class="dt-icon" viewBox="0 0 24 24" aria-hidden="true"><mask id="dt-bite"><rect width="24" height="24" fill="#fff"/><circle class="dt-bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="dt-body" cx="12" cy="12" r="9" mask="url(#dt-bite)"/><g class="dt-rays"><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(0 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(45 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(90 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(135 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(180 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(225 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(270 12 12)"/><line x1="12" y1="1.75" x2="12" y2="3.75" transform="rotate(315 12 12)"/></g></svg></button>
+  </nav>
+
+  <main class="proj-col" style="animation-delay:0.05s">
+    <div class="proj-header-group">
+      <div class="proj-title-block">
+        <h1 class="proj-title-new">Floor Planner</h1>
+        <p class="proj-subtitle-new">A one-bedroom floor plan you can furnish from above, then walk through in 3D. One toggle raises the walls and drops you to eye level.</p>
+      </div>
+      <div class="proj-meta-row-new">
+        <div class="proj-meta-item"><span class="proj-meta-label">Company</span><span class="proj-meta-value">Personal</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Year</span><span class="proj-meta-value">December 2026</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Platform</span><span class="proj-meta-value">Web</span></div>
+      </div>
+      <a href="floor-planner-app.html" class="proj-dl-btn">Open the planner</a>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Context</h2>
+      <p class="proj-caption-body">Apartment listings come with a floor plan and two dimensions. That is enough to know the rooms exist, and not enough to know whether your sofa fits or how the place will feel with things in it. Floor Planner traces a real listing plan to scale, living room 21′1″ by 10′11″ and bedroom 11′3″ by 10′1″, and lets you furnish it.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/hero.webp" alt="The furnished one-bedroom plan seen from above, with a furniture tray along the bottom" decoding="async" />
+      </div>
+      <p class="proj-image-caption">The plan view, furnished with a sample layout.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Problem</h2>
+      <p class="proj-caption-body">Room planners usually make you choose. A top-down plan is the right tool for arranging, but it hides scale and sightlines. A 3D view shows what a room feels like, but it is clumsy for moving things around. The goal was one model with both views, and a move between them smooth enough that you never lose your place.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/transition.webp" alt="Mid-transition: the walls rising out of the plan as the camera tilts down toward eye level" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">Halfway through the switch: walls rise out of the drawing as the camera swoops down.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Role &amp; Approach</h2>
+      <p class="proj-caption-body">I designed and built it as a single 3D scene. The plan is that scene seen from straight above, with the walls pressed flat and drawn in charcoal like the listing sheet. Pressing Walk raises the walls to 9′, turns them white, tilts the camera from overhead to eye level and widens the lens, all in one eased 1.8 second move. A blue marker in the plan sets where you will be standing and which way you will face. It runs in the browser on Three.js.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/walk.webp" alt="First-person view of the living room: sofa, armchair, coffee table, media console and a round dining table by the windows" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">Walk view, from the foyer toward the living room windows.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Furniture</h2>
+      <p class="proj-caption-body">The tray holds 27 pieces at real sizes in inches, grouped into Living, Dining, Bedroom, Work and Decor: sofas and a sectional, queen, full and king beds, tables, stools, a bookshelf, rugs, lamps and plants. Drag a piece to place it, snapping to the inch. Selecting one shows its size and lets you rotate it, duplicate it, delete it or change its color. Undo covers every change, and the layout saves on your device.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/furniture.webp" alt="A sectional selected in the plan with its dimensions and the rotate, duplicate, delete and color controls" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">A sectional, selected: 104″ by 66″, with its controls.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Walking through</h2>
+      <p class="proj-caption-body">In Walk you look around by dragging and move with WASD, an on-screen stick on phones, or by tapping a spot on the floor. Walls, counters and furniture all block you, so a tight path between the bed and the dresser feels tight. You can keep arranging from here too: drag a piece across the floor or add a new one where you are looking.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/kitchen.webp" alt="First-person view past the kitchen island toward the dining table and living room" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">Past the kitchen island toward the dining table.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Light &amp; Mirror</h2>
+      <p class="proj-caption-body">Afternoon sun comes through the west windows and casts soft shadows, so the plan reads like a rendered architectural drawing and the walkthrough has real light on the floor. The same unit is often built mirrored on other floors, so one button flips the whole plan left to right, carrying the furniture and your undo history with it.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--room">
+        <img src="assets/floor-planner/mirror.webp" alt="The same furnished plan mirrored left to right" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">The mirrored unit, with the same furniture flipped into place.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Try it</h2>
+      <p class="proj-caption-body">This one is live. Drag furniture around the plan, add a few pieces from the tray, then press Walk and look around.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--embed proj-panel--room-live">
+        <iframe data-src="floor-planner-app.html" title="Floor Planner"></iframe>
+        <button type="button" class="live-start" style="background-image:url('assets/floor-planner/hero.webp')"><span>Start the planner</span></button>
+      </div>
+      <p class="proj-image-caption">Not a mockup. Or <a href="floor-planner-app.html">open it full screen</a>.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Summary</h2>
+      <p class="proj-caption-body">Floor Planner turns a listing sheet into a place you can stand in. Arrange it from above, then walk in and check that it works.</p>
+    </div>
+  </main>
+  <script>window.__csSrc=document.querySelector('main.proj-col').cloneNode(true);</script>
+  <!-- Desktop: the Board (board-layout.js). Phones fall through to the
+       scrolling layout in case-layout.js. -->
+  <script src="board-layout.js"></script>
+  <script src="case-layout.js"></script>
+  <script src="case-tldr.js"></script>
+  <div id="cs-ready" hidden></div>
+
+  <footer class="splash-footer proj-footer blur-in" style="animation-delay:0.1s">
+    <div class="sidebar-meta">
+      <p class="last-updated">Last updated: December 12th, 2026</p>
+      <p class="weather">
+        <span>New York &bull; <span id="clock">12:00:00 PM</span>, <span class="weather-temp">87&deg;F</span>, <span class="weather-cond">Mainly clear</span></span>
+        <span class="weather-icon" role="img" aria-label="Mainly clear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M19.5 4.5l-1.6 1.6M6.1 17.9l-1.6 1.6"/></svg></span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script type="module" src="sound.js"></script>
+
+</body>
+</html>
