@@ -675,6 +675,7 @@
       { href: 'room-editor.html',            title: 'Room Editor',    clear: false, video: 'assets/tiles/room-editor.mp4',  bg: '#e8e3dc' },
       { href: 'metrarium.html',             title: 'Metrarium',      clear: false, video: 'assets/tiles/metrarium.mp4', bg: '#0a0e19' },
       { href: 'pickguard-bench.html',     title: 'Pickguard Bench', clear: false, video: 'assets/tiles/pickguard-bench.mp4', bg: '#e4e7ec' },
+      { href: 'pathway.html',              title: 'Pathway',       clear: false, video: 'assets/tiles/pathway.mp4', bg: '#0a0d12' },
       { href: 'floor-planner.html',        title: 'Floor Planner', clear: false, video: 'assets/tiles/floor-planner.mp4', bg: '#f3f2ef' },
       { href: 'clear-terminal-guide.html',   title: 'Terminal Guide', clear: true, video: 'assets/terminal-guide.mp4',       bg: '#e5e5e5' },
       { href: 'clear-location-details.html', title: 'Locations',      clear: true, video: 'assets/gallery-location-search.mp4', bg: '#e1e1e1' },

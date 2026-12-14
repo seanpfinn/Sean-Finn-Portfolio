@@ -25,7 +25,7 @@
     return n;
   }
   function text(n) { return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
-  function sentences(s) { return s.match(/[^.!?]+(?:[.!?]+(?=\s+[A-Z“"(]|$)|$)/g) || [s]; }
+  function sentences(s) { return s.match(/(?:[^.!?]|[.](?=\d))+(?:[.!?]+(?=\s+[A-Z“"(]|$)|$)/g) || [s]; }
   // The lead sentence, or the first two when the first is only a few words.
   function lead(s) {
     var all = sentences(s), out = all[0].trim();
