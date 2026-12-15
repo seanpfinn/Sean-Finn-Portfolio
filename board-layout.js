@@ -298,7 +298,11 @@
   });
   stage.addEventListener('mousedown', function (e) { if (!(e.target.closest && e.target.closest(NOGRAB))) e.preventDefault(); });
 
+  // While the TL;DR sheet is up it scrolls on its own; the board stays put underneath.
+  function tldrUp() { return document.documentElement.classList.contains('tldr-on'); }
+
   addEventListener('wheel', function (e) {
+    if (tldrUp()) return;
     if (e.target.closest && e.target.closest('.splash-nav-links, .bd-map, [class*="miniplayer"]')) return;
     e.preventDefault();
     stop();
@@ -319,6 +323,7 @@
   }, { passive: false });
 
   addEventListener('keydown', function (e) {
+    if (tldrUp()) return;
     if (e.target.closest && e.target.closest('input, textarea, [contenteditable]')) return;
     var n = nearest();
     if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown' || (e.key === ' ' && !e.shiftKey)) { e.preventDefault(); toZone(n + 1); }
