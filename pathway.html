@@ -209,20 +209,21 @@
       <div class="proj-meta-row-new">
         <div class="proj-meta-item"><span class="proj-meta-label">Company</span><span class="proj-meta-value">Personal</span></div>
         <div class="proj-meta-item"><span class="proj-meta-label">Year</span><span class="proj-meta-value">December 2026</span></div>
-        <div class="proj-meta-item"><span class="proj-meta-label">Platform</span><span class="proj-meta-value">iOS, watchOS</span></div>
+        <div class="proj-meta-item"><span class="proj-meta-label">Platform</span><span class="proj-meta-value">iOS 18+</span></div>
       </div>
+      <a href="https://www.getpathway.app" class="proj-dl-btn" target="_blank" rel="noopener">Visit getpathway.app</a>
     </div>
 
     <div class="proj-caption">
       <h2 class="proj-caption-label">Context</h2>
-      <p class="proj-caption-body">PATH carries riders under the Hudson between New Jersey and Manhattan, and its official app, RidePATH, is how most of them check when the next train comes. Pathway is a native SwiftUI redesign of that app for iOS 27, built in Swift with no dependencies and running on PATH&#8217;s own live arrivals feed.</p>
+      <p class="proj-caption-body">PATH carries riders under the Hudson between New Jersey and Manhattan, and its official app, RidePATH, is how most of them check when the next train comes. Pathway is a native SwiftUI redesign of that app, built in Swift with no third-party libraries and running on PATH&#8217;s own live arrivals feed. It runs on iOS 18 and later, with Liquid Glass on iOS 26.</p>
     </div>
 
     <div class="proj-panel-group">
       <div id="proj-hero" class="proj-panel-new proj-panel--media proj-panel--pw">
-        <img src="assets/pathway/hero.webp" alt="Three Pathway screens over a dark river: the system map, the Now tab at Grove Street with a 9 minute countdown to 33rd Street, and a trip from Newport to 33rd Street" decoding="async" />
+        <img src="assets/pathway/hero.webp?v=2" alt="Three Pathway screens over a dark river: the system map, the Now tab at Grove Street with 9 minutes to the next train to 33rd Street, and a trip from Newport to 33rd Street" decoding="async" />
       </div>
-      <p class="proj-image-caption">Map, Now and a trip, in tunnel ink.</p>
+      <p class="proj-image-caption">Map, Now and a trip.</p>
     </div>
 
     <div class="proj-caption">
@@ -232,86 +233,91 @@
 
     <div class="proj-panel-group">
       <div class="proj-panel-new proj-panel--media proj-panel--pw">
-        <img src="assets/pathway/problem.webp" alt="2.2 stars, 94% of 244 reviews negative, beside the current RidePATH app on its Favorite Stations screen: a plain list of 13 stations to tick and drag into order" decoding="async" loading="lazy" />
+        <img src="assets/pathway/problem.webp?v=2" alt="2.2 stars, 94% of 244 reviews negative, beside the current RidePATH app on its Favorite Stations screen: a plain list of 13 stations to tick and drag into order" decoding="async" loading="lazy" />
       </div>
       <p class="proj-image-caption">RidePATH today, and what riders say about it.</p>
     </div>
 
     <div class="proj-caption">
       <h2 class="proj-caption-label">Role &amp; Approach</h2>
-      <p class="proj-caption-body">I designed and built it, working from four rules. Answer before asking: open on the nearest or pinned station and the direction you usually ride, with no picker. Be honest about freshness. Answer the real question, which is not when the train comes but whether you can make it. And let the river be the interface: direction is To New York or To New Jersey, with the Hudson in the switch, the map and the icon. Your walk time and the train&#8217;s time become one bar that reads Leave in 4 min, Leave now or Run for it, and as you scroll, the next train stays pinned at the top.</p>
+      <p class="proj-caption-body">I designed and built it, working from four rules. Answer before asking: open on the nearest or pinned station and the direction you usually ride, with no picker. Be honest about freshness. Answer the real question, which is not when the train comes but whether you can make it. And let the river be the interface: direction is To New York or To New Jersey, with the Hudson in the switch and on the map. Now leads with one card for the next train: a 100 pt countdown, when it leaves and when it arrives, and a bar that turns your walk into Leave in 2 min, Leave now or Run for it.</p>
     </div>
 
     <div class="proj-panel-group">
       <div class="proj-panel-new proj-panel--media proj-panel--pw proj-panel--pw-paper">
-        <img src="assets/pathway/now.webp" alt="The Now tab at Grove Street with the next train to 33rd Street in 9 minutes and Leave in 2 min, beside the scrolled view with the next train pinned at the top" decoding="async" loading="lazy" />
+        <img src="assets/pathway/now.webp?v=2" alt="The Now tab at Grove Street with the next train to 33rd Street in 9 minutes, leaving 2:41 PM and arriving 2:59 PM, and Leave in 2 min, beside the Stations tab listing every station with its lines and next times each way" decoding="async" loading="lazy" />
       </div>
-      <p class="proj-image-caption">Now, and the same screen scrolled with the next train pinned.</p>
+      <p class="proj-image-caption">Now, and every station with its next train each way.</p>
     </div>
 
     <div class="proj-caption">
       <h2 class="proj-caption-label">Live, or scheduled</h2>
-      <p class="proj-caption-body">Countdowns tick every second, anchored to the timestamp in PATH&#8217;s feed, with a footer that says how fresh they are, like Live, updated 8 seconds ago. If the feed can&#8217;t be reached, Pathway falls back to the published schedule and marks every time SCHEDULED, so a guess never passes for a live time. Station pages show departures on a split-flap board, and an approach strip slides trains toward you so gaps and bunching are visible at a glance.</p>
+      <p class="proj-caption-body">Times come from PATH&#8217;s feed every 20 seconds and count down every second. If the feed doesn&#8217;t list a train, Pathway shows the published time and says it&#8217;s scheduled, so a guess never passes for a live time. Each station opens as a sheet with a split-flap board for both directions, a Getting In card for step-free access, and Apple Look Around for the walk to the entrance.</p>
     </div>
 
     <div class="proj-panel-group">
       <div class="proj-panel-new proj-panel--media proj-panel--pw">
-        <img src="assets/pathway/station.webp" alt="The Grove Street station page beside a close-up of its departure board: 33rd Street in 9 minutes, World Trade Center in 12, and more" decoding="async" loading="lazy" />
+        <img src="assets/pathway/station.webp?v=2" alt="The Grove Street station sheet in dark mode beside a close-up of its departure board: 33rd Street at 2:41, World Trade Center at 2:44, and more" decoding="async" loading="lazy" />
       </div>
       <p class="proj-image-caption">Grove Street&#8217;s board, flaps and all.</p>
     </div>
 
     <div class="proj-caption">
       <h2 class="proj-caption-label">The map</h2>
-      <p class="proj-caption-body">The static PDF map becomes a MapKit map in a muted style. Lines run through each station&#8217;s real coordinates, and trains glide between stops, placed from live arrival times. Tap a station to open its board, or tap a line to isolate it.</p>
+      <p class="proj-caption-body">The static PDF map becomes a live map. Lines run through each station&#8217;s real coordinates, with the Hudson down the middle, and trains glide between stops, placed from live arrival times. On weekends the map shows only the lines that are running.</p>
     </div>
 
     <div class="proj-panel-group">
       <div class="proj-panel-new proj-panel--media proj-panel--pw">
-        <img src="assets/pathway/map.webp" alt="A close-up of the system map with the four PATH lines running through Hoboken, Newport, Grove Street, Exchange Place and World Trade Center, beside the full Map tab" decoding="async" loading="lazy" />
+        <img src="assets/pathway/map.webp?v=2" alt="A close-up of the map: Hoboken, Newport, Grove Street and Exchange Place on the New Jersey side, with the four lines crossing the river, beside the full Map tab" decoding="async" loading="lazy" />
       </div>
-      <p class="proj-image-caption">Under the Hudson: six trains moving now.</p>
+      <p class="proj-image-caption">Under the Hudson, live.</p>
     </div>
 
     <div class="proj-caption">
-      <h2 class="proj-caption-label">Trips</h2>
-      <p class="proj-caption-body">Trip planning moves into its own tab. Pick two stations and each option draws as a proportional bar in line colors, with a fare and a Go in 3 min. A trip&#8217;s detail runs down a colored rail, stop by stop, with the transfer and its wait called out. Start trip puts a Live Activity on the Lock Screen and in the Dynamic Island, and on Apple Watch in the Smart Stack. It moves to the next step on its own and ends when you arrive.</p>
+      <h2 class="proj-caption-label">Trips and the Lock Screen</h2>
+      <p class="proj-caption-body">Pick two stations and each option draws as a proportional bar in line colors. A trip&#8217;s detail runs down a colored rail, stop by stop, with the fare, the transfer and its wait. Start the trip and it follows you on the Lock Screen and in the Dynamic Island as a live ticket, counting down to the train and then to your stop. A leave-by reminder can nudge you when it&#8217;s time to head out.</p>
     </div>
 
     <div class="proj-panel-group">
       <div class="proj-panel-new proj-panel--media proj-panel--pw proj-panel--pw-paper">
-        <img src="assets/pathway/trip.webp" alt="Where to? with Newport to 33rd Street and two options, beside the trip detail: 24 minutes with a change at Hoboken" decoding="async" loading="lazy" />
+        <img src="assets/pathway/trip.webp?v=2" alt="Trip detail from Newport to 33rd Street: 24 minutes, $3.25, a change at Hoboken with a 4 minute wait, beside the Lock Screen with the trip as a Live Activity counting down 3:42 to the train to 33rd Street" decoding="async" loading="lazy" />
       </div>
-      <p class="proj-image-caption">Two ways from Newport to 33rd Street, and the faster one, step by step.</p>
-    </div>
-
-    <div class="proj-caption">
-      <h2 class="proj-caption-label">Status</h2>
-      <p class="proj-caption-body">Alerts become a line-by-line status list, modeled on the MTA app, with elevators and escalators as their own section. An incident opens to what happened, how to get across another way, by NJ Transit, light rail, bus or ferry, and a timeline of updates. The example shown is sample data modeled on the December 12&#8211;13, 2026 signal outage.</p>
-    </div>
-
-    <div class="proj-panel-group">
-      <div class="proj-panel-new proj-panel--media proj-panel--pw">
-        <img src="assets/pathway/status.webp" alt="The Status tab with one line delayed, service alerts and elevator outages, beside an incident detail for a systemwide suspension listing four ways across" decoding="async" loading="lazy" />
-      </div>
-      <p class="proj-image-caption">Status, and a suspension with its ways across.</p>
-    </div>
-
-    <div class="proj-caption">
-      <h2 class="proj-caption-label">Visual system</h2>
-      <p class="proj-caption-body">Tunnel ink for reading underground, warm paper text, and one amber signal taken from the countdown clocks on the platforms. The four line colors stay pure, and they are the only other saturated colors besides status. Station names and countdowns are set in SF Pro Compressed Heavy, for the energy of a departure board and room for long names, with SF Mono wherever numbers tick. Controls float in Liquid Glass. The icon is the front of a PATH car.</p>
-    </div>
-
-    <div class="proj-panel-group">
-      <div class="proj-panel-new proj-panel--media proj-panel--pw proj-panel--pw-paper">
-        <img src="assets/pathway/system.webp" alt="The palette: tunnel, paper, signal and surface, the four line colors, a type sample reading Grove St 4 min, and the app icon, the front of a PATH train" decoding="async" loading="lazy" />
-      </div>
-      <p class="proj-image-caption">Tunnel, paper, one signal, and the line colors.</p>
+      <p class="proj-image-caption">A trip, stop by stop, and the same trip on the Lock Screen.</p>
     </div>
 
     <div class="proj-caption">
       <h2 class="proj-caption-label">Widgets</h2>
-      <p class="proj-caption-body">A Next PATH train widget works for any station and direction, in small and medium sizes on the Home Screen and as rectangular, circular and inline widgets on the Lock Screen. It reads the same live feed. Settings let you choose which lines, planned work and elevator outages to hear about, and set a daily commute reminder.</p>
+      <p class="proj-caption-body">Next-train widgets count down for any station and direction on the Home Screen and the Lock Screen, from the same live feed.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--pw">
+        <img src="assets/pathway/widgets.webp?v=2" alt="The Home Screen with Pathway widgets for Grove Street: To New York and To New Jersey side by side, and a small widget showing 4 minutes to the next train" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">Grove Street on the Home Screen.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Alerts</h2>
+      <p class="proj-caption-body">PATH&#8217;s own messages show up where they matter: the newest one for your lines on Now, and the last 48 hours on Status. A small push service checks PATH&#8217;s alerts every minute and notifies riders by line. There&#8217;s no account and no tracking, only an anonymous push token, and location never leaves the phone.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Visual system</h2>
+      <p class="proj-caption-body">Paper and tunnel ink, one amber signal for countdowns, and PATH blue for links. The four line colors stay pure and are the only other saturated colors. Station names, countdowns and line pills are set in Big Shoulders Display, for departure-board energy and room for long names, with Inter for everything else and Phosphor icons throughout. The app icon is the wordmark, in light, dark and tinted, with the original train icon kept as an alternate. Every text color meets WCAG AA in both modes.</p>
+    </div>
+
+    <div class="proj-panel-group">
+      <div class="proj-panel-new proj-panel--media proj-panel--pw proj-panel--pw-paper">
+        <img src="assets/pathway/system.webp?v=2" alt="The PATHWAY wordmark, the four line pills, the palette (paper, tunnel, signal, PATH blue, river) and the wordmark app icon in light and dark" decoding="async" loading="lazy" />
+      </div>
+      <p class="proj-image-caption">Wordmark, line pills, palette and icons.</p>
+    </div>
+
+    <div class="proj-caption">
+      <h2 class="proj-caption-label">Progress</h2>
+      <p class="proj-caption-body">Version 1.1 is set up in App Store Connect as Pathway: PATH Train Times, with its privacy label, screenshots and listing in place. Development has moved on to 1.1.1, now at build 31, which brought the app in line with the latest Figma designs. The marketing site is live at getpathway.app.</p>
     </div>
 
     <div class="proj-caption">
@@ -330,7 +336,7 @@
 
   <footer class="splash-footer proj-footer blur-in" style="animation-delay:0.1s">
     <div class="sidebar-meta">
-      <p class="last-updated">Last updated: December 13th, 2026</p>
+      <p class="last-updated">Last updated: December 22nd, 2026</p>
       <p class="weather">
         <span>New York &bull; <span id="clock">12:00:00 PM</span>, <span class="weather-temp">87&deg;F</span>, <span class="weather-cond">Mainly clear</span></span>
         <span class="weather-icon" role="img" aria-label="Mainly clear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M19.5 4.5l-1.6 1.6M6.1 17.9l-1.6 1.6"/></svg></span>
