@@ -3067,7 +3067,7 @@ html.is-canvas body { position: fixed; inset: 0; width: 100%; }
 .nav-icon.is-canvas .splash-hero { z-index: 211; pointer-events: none; }
 
 .canvas-field { position: absolute; inset: 0; }
-/* The dot grid behind the work (home-canvas.js pans it with the field). */
+/* The dot grid behind the work. Fixed: the tiles glide over it. */
 .canvas-dots {
   position: absolute;
   inset: 0;
@@ -3075,6 +3075,7 @@ html.is-canvas body { position: fixed; inset: 0; width: 100%; }
   --dot: rgba(9, 9, 11, 0.16);
   background-image: radial-gradient(circle, var(--dot) 0.75px, transparent 1.1px);
   background-size: 1.375rem 1.375rem;
+  background-position: center;
 }
 .dark .canvas-dots { --dot: rgba(250, 250, 250, 0.13); }
 
