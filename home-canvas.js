@@ -161,6 +161,13 @@ window.cursorTag = window.cursorTag || (function () {
   }
   stage.appendChild(frost);
 
+  // A quiet dot grid under the tiles. It's pinned to the field, so it pans
+  // with the work and makes the drag read as moving across a surface.
+  var dots = document.createElement('div');
+  dots.className = 'canvas-dots';
+  dots.setAttribute('aria-hidden', 'true');
+  stage.insertBefore(dots, field);
+
   var live = new Map();                 // "j,i" -> tile on the field
   var spare = cards.map(function () { return []; });   // off-field, per project
 
@@ -201,6 +208,7 @@ window.cursorTag = window.cursorTag || (function () {
   var entering = false;
   function layout() {
     var cx = CX, cy = CY, R2 = (W * W + H * H) / 4;
+    dots.style.backgroundPosition = pan.x.toFixed(1) + 'px ' + pan.y.toFixed(1) + 'px';
     var seen = new Set();
     var j0 = Math.floor((-pan.x - cw) / cw), j1 = Math.ceil((W - pan.x) / cw);
     for (var j = j0; j <= j1; j++) {
