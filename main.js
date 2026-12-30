@@ -676,6 +676,7 @@
       { href: 'metrarium.html',             title: 'Metrarium',      clear: false, video: 'assets/tiles/metrarium.mp4', bg: '#0a0e19' },
       { href: 'pickguard-bench.html',     title: 'Pickguard Bench', clear: false, video: 'assets/tiles/pickguard-bench.mp4', bg: '#e4e7ec' },
       { href: 'command-center.html',       title: 'Command Center', clear: false, video: 'assets/tiles/command-center.mp4?v=2', bg: '#070708' },
+      { href: 'mentor.html',              title: 'Mentor',       clear: false, video: 'assets/tiles/mentor.mp4?v=1', bg: '#ff401a' },
       { href: 'pathway.html',              title: 'Pathway',       clear: false, video: 'assets/tiles/pathway.mp4?v=3', bg: '#0a0d12' },
       { href: 'floor-planner.html',        title: 'Floor Planner', clear: false, video: 'assets/tiles/floor-planner.mp4', bg: '#f3f2ef' },
       { href: 'clear-terminal-guide.html',   title: 'Terminal Guide', clear: true, video: 'assets/terminal-guide.mp4',       bg: '#e5e5e5' },
